@@ -18,7 +18,7 @@ Member of the [Quantum Information](https://www.lip6.fr/recherche/team_membres.p
 
 #### Employment History:
 
-* **Postdoctoral Researcher:** [IQOQI Vienna](https://www.iqoqi-vienna.at/people/staff/marco-tulio-coelho-quintino), Vienna, Austria (Mar 2021 -- Aug 2022) \\
+* **Postdoctoral Researcher:** [IQOQI Vienna](https://www.iqoqi-vienna.at/), Vienna, Austria (Mar 2021 -- Aug 2022) \\
 In the group of Prof. [Časlav Brukner](https://www.quantumfoundations.org/people.html) \\
 Funding:  [ESQ postdoc fellowship](https://www.oeaw.ac.at/esq/home/esq-postdocs/postdoc-application/current-esq-postdocs/quintino-marco-tulio)
 
@@ -27,12 +27,12 @@ In the group of Prof. [Časlav Brukner](https://www.quantumfoundations.org/peopl
 Funding:  Austrian Science Fund (FWF) through the [SFB project BeyondC](https://www.beyondc.at)
 
 * **Postdoctoral Researcher:** [The University of Tokyo](https://www.u-tokyo.ac.jp), Tokyo, Japan (Mar 2019 -- May 2020)\\
-In the group of Prof. [Mio Murao](http://www.eve.phys.s.u-tokyo.ac.jp/people_e.html) \\
+In the group of Prof. [Mio Murao](https://www.s.u-tokyo.ac.jp/en/people/murao_mio/) \\
 Funding:  [MEXT Q-LEAP programme (Japan)](https://www.jst.go.jp/stpp/q-leap/en/index.html)
 
 * **Postdoctoral Researcher:** [The University of Tokyo](https://www.u-tokyo.ac.jp), Tokyo, Japan (Nov 2016 -- Nov 2018)\\
-In the group of Prof. [Mio Murao](http://www.eve.phys.s.u-tokyo.ac.jp/people_e.html) \\
-Funding:  [JSPS postdoctoral fellowship](https://www.jsps.go.jp/english/e-fellow/postdoctoral.html)
+In the group of Prof. [Mio Murao](https://www.s.u-tokyo.ac.jp/en/people/murao_mio/) \\
+Funding:  [JSPS postdoctoral fellowship](https://www.jsps.go.jp/english/e-fellow/e-ippan/index.html)
 
 #### Education:
 
