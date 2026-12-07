@@ -104,7 +104,7 @@ L2 and L3 denote undergraduate years 2 and 3; M1 and M2 denote master's years 1 
 
 ## Summer schools and inter-university teaching
 
-- **[QALYPSO 2026](https://qalypso.squarespace.com/advanced2026)** — invited lecturer; two lectures on semidefinite programming for quantum information.
+- **[QALYPSO 2026](https://qalypso.squarespace.com/advanced2026)** — Aug–Sep 2026; invited lecturer; 2 lectures on semidefinite programming for quantum information.
 
 - **[4EU+: Quantum Information and Quantum Many-Body Theory](https://qmath.ku.dk/teaching/4eu-2026/)** — spring 2026; lectures (2 h).<br>
   Sorbonne University, Paris (online), France.
