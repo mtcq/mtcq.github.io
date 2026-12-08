@@ -63,7 +63,6 @@ description: Current and former members of my research group.
   Co-supervised with [Akihito Soeda](https://www.nii.ac.jp/en/faculty/informatics/soeda_akihito/) (NII, Tokyo, Japan).
 
 - **[Lucas Porto](https://lip6.fr/Lucas.Porto)** (April 2025--present)
-  Co-supervised with [Mattia Walschaers](https://www.walschaers.com/) (Sorbonne University, Paris, France)
 
 - **[Vanessa Brzić](https://lip6.fr/Vanessa.Brzic)** (October 2023--present)
 
