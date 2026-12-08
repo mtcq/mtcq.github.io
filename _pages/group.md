@@ -53,6 +53,9 @@ description: Current and former members of my research group.
 
 ### PhD students
 
+- **[Kristin Sundal Lien](https://lip6.fr/Kristin.Sundal-Lien)** (November 2026--present)
+  Co-supervised with [Damian Markham](https://qi.lip6.fr/people/damian-markham/) (LIP6, Paris, France).
+
 - **[Polina Chernyshova](https://lip6.fr/Polina.Chernyshova)** (December 2025--present)
   Co-supervised with [Mio Murao](https://www.s.u-tokyo.ac.jp/en/people/murao_mio/) (The University of Tokyo, Tokyo, Japan).
 
@@ -64,11 +67,7 @@ description: Current and former members of my research group.
 
 - **[Vanessa Brzić](https://lip6.fr/Vanessa.Brzic)** (October 2023--present)
 
-### Master's student
-
-- **[Kristin Sundal Lien](https://lip6.fr/Kristin.Sundal-Lien)** (September 2025--August 2026)
-
-## Former students:
+## Past supervision
 {: .group-section-title .mt-5 }
 
 ### PhD co-supervision
@@ -81,11 +80,22 @@ description: Current and former members of my research group.
   *Quantum algorithms for higher-order quantum transformations of universal unitary operations*<br>
   Main supervisor: [Mio Murao](https://www.s.u-tokyo.ac.jp/en/people/murao_mio/) (University of Tokyo).
 
-### Master's student co-supervision
+### Master's thesis supervision
 
-- **Wataru Yokojima** (July 2018--July 2020)
+- **[Kristin Sundal Lien](https://lip6.fr/Kristin.Sundal-Lien)** (September 2025--August 2026)
+  *Entanglement and channel discrimination: sometimes less is more*
+
+- **[Charbel Eid](https://qi.lip6.fr/people/charbel-eid/)** (March--September 2025)
+  *Optimal discrimination between quantum measurements and quantum instruments*
+
+- **[Loïc Divry-Kennedy](https://qi.lip6.fr/people/loic-divry-kennedy/)** (February--August 2025)
+  *Discriminating qubit states and channels from any finite group*
+
+### Master's thesis co-supervision
+
+- **Wataru Yokojima** (July 2018--February 2020)
   *Consequences of preserving reversibility in quantum superchannels*<br>
-  Main supervisor:  [Mio Murao](https://www.s.u-tokyo.ac.jp/en/people/murao_mio/) (University of Tokyo).
+  Main supervisor: [Mio Murao](https://www.s.u-tokyo.ac.jp/en/people/murao_mio/) (The University of Tokyo). Wataru continued his doctoral research with me until July 2020.
 
 - **[Qingxiuxiong Dong](https://orcid.org/0000-0002-2257-115X)** (June 2017--January 2018)
   *Quantum implementability of maps and supermaps*<br>
@@ -93,20 +103,19 @@ description: Current and former members of my research group.
 
 ### Master's interns
 
-- **[Loïc Divry-Kennedy](https://qi.lip6.fr/people/loic-divry-kennedy/)** (February--August 2025)
-  *Discriminating qubit states and channels from any finite group*
-
-- **[Charbel Eid](https://qi.lip6.fr/people/charbel-eid/)** (April--June 2023; March--September 2025)
-  *Optimal discrimination between quantum measurements and quantum instruments*
-
-- **[Yuki Koizumi](https://scholar.google.ca/citations?user=os1fWC4AAAAJ&hl=en)** (February--March 2024)
-  *Equivalence between unitary estimation and deterministic port-based teleportation*
-
 - **[Shijun Zhang](https://qi.lip6.fr/people/shijun-zhang/)** (April--June 2023; January--April 2024)
   *Perfect discrimination of unitary operations when k calls are available*
 
+- **[Charbel Eid](https://qi.lip6.fr/people/charbel-eid/)** (April--June 2023)
+  *Optimal discrimination between quantum measurements and instruments*
+
 - **[Ethan Obadia](https://qi.lip6.fr/people/ethan-obadia/)** (April--June 2023)
   *Quantum channel discrimination with partially entangled states*
+
+### Undergraduate research student
+
+- **[Yuki Koizumi](https://scholar.google.ca/citations?user=os1fWC4AAAAJ&hl=en)** (February--March 2024)
+  *Equivalence between unitary estimation and deterministic port-based teleportation*
 
 ### Visiting PhD student
 

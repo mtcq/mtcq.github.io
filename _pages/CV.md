@@ -7,7 +7,7 @@ nav_order: 2
 ---
 
 
-Download my [short CV (2 pages)]({{ '/assets/CV/cvMTQ-short.pdf' | relative_url }}) or [long CV (19 pages)]({{ '/assets/CV/cvMTQ-long.pdf' | relative_url }}), updated on 7 December 2026.
+Download my [short CV (2 pages)]({{ '/assets/CV/cvMTQ-short.pdf' | relative_url }}) or [long CV (19 pages)]({{ '/assets/CV/cvMTQ-long.pdf' | relative_url }}), updated on 8 December 2026.
 
 #### Current Employment:
 
